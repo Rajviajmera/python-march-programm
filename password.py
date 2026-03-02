@@ -1,0 +1,5 @@
+print("creat your password")
+print("your password must contain symboles , string ,numbers\nwhich make it strong password")
+print("      -         -")
+password=input("enter you valid & secure password:")
+print("show your password:",password)
